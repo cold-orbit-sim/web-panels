@@ -4,6 +4,26 @@ Static web server for Cold Orbit's browser-based auxiliary screens. No build
 step, no framework, no runtime dependencies beyond Python 3 (stdlib) and a
 Mosquitto broker.
 
+## Screenshots
+
+Captured 2026-12-11 with `mock/mock-everything.sh` feeding a local broker (1280×720 touchscreen, 800×480 hardpoint panels).
+
+### Touchscreen (`public/index.html?mode=<view>`)
+
+| | |
+|---|---|
+| ![engineering](docs/screenshots/touchscreen-engineering.png) | ![propulsion](docs/screenshots/touchscreen-propulsion.png) |
+| ![ftl](docs/screenshots/touchscreen-ftl.png) | ![turrets](docs/screenshots/touchscreen-turrets.png) |
+| ![missiles](docs/screenshots/touchscreen-missiles.png) | ![comms](docs/screenshots/touchscreen-comms.png) |
+| ![hardpoints](docs/screenshots/touchscreen-hardpoints.png) | ![map](docs/screenshots/touchscreen-map.png) |
+
+### Hardpoint panels (`hardpoint-panel/?panel=1–4`)
+
+| | |
+|---|---|
+| ![panel 1](docs/screenshots/hardpoint-panel-1.png) | ![panel 2](docs/screenshots/hardpoint-panel-2.png) |
+| ![panel 3](docs/screenshots/hardpoint-panel-3.png) | ![panel 4](docs/screenshots/hardpoint-panel-4.png) |
+
 ## Project layout
 
 ```
